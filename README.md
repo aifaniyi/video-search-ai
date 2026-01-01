@@ -1,6 +1,6 @@
 # Video Search AI System
 
-A local, AI-powered video search platform that enables semantic search through video content using audio transcripts, visual scene descriptions, and object detection. Built with open-source models and optimized for Apple Silicon.
+A local, AI-powered video search platform that enables semantic search through video content using audio transcripts, visual scene descriptions, and object detection. Built with open-source models.
 
 ## Features
 
@@ -164,11 +164,6 @@ Search supports:
 - **Scene search**: "red car in parking lot"
 - **Object search**: "dog running"
 - **Multi-modal**: Combines all sources
-
-### Check System Status
-```bash
-python pipeline.py status
-```
 
 ## Configuration
 
