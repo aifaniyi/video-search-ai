@@ -1,0 +1,14 @@
+.project/
+
+__pycache__/
+*.pyc
+*.pyo
+
+videos/
+
+docker/qdrant_storage/
+
+models_cache/
+temp/
+
+yolo11n.pt

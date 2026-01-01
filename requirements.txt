@@ -1,0 +1,13 @@
+torch>=2.0.0
+torchvision
+faster-whisper
+ultralytics
+qdrant-client
+sentence-transformers
+opencv-python
+ffmpeg-python
+Pillow
+numpy
+pandas
+pydantic
+requests
